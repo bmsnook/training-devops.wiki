@@ -14,7 +14,7 @@
 
 ## Weekend 04
 [Class-07,-2018-06-30](https://github.com/bmsnook/training-devops/wiki/Class-07,-2018-06-30)  
-[Class-08,-2018-06-31](https://github.com/bmsnook/training-devops/wiki/Class-08,-2018-06-31)  
+[Class-08,-2018-07-01](https://github.com/bmsnook/training-devops/wiki/Class-08,-2018-07-01)  
 
 ## Weekend 05
 [Class-09,-2018-07-07](https://github.com/bmsnook/training-devops/wiki/Class-09,-2018-07-07)  
